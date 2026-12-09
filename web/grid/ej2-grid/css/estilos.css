@@ -1,6 +1,6 @@
 *{
 	box-sizing: border-box;
-	margin: 0 auto;
+	margin: 0;
 }
 
 body {
@@ -10,6 +10,7 @@ body {
 .tarjetas_h1 {
 	font-size: 3rem;
 	padding: 2rem 0;
+	text-align: center;
 }
 
 .tarjeta_titulo {
